@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="朱宁的品牌营销设计作品集，涵盖品牌创意、AIGC 营销视觉与 B 端视觉。">
+<title>朱宁 · 资深视觉设计师作品集</title>
+<link rel="icon" href="zn-logo.png" type="image/png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<div class="progress" aria-hidden="true"></div>
+<div class="sticky-header"><header class="bar"><a href="#top" class="logo logo-image" aria-label="朱宁 · 返回顶部"></a><div class="header-actions"><button type="button" class="theme-toggle" id="theme-toggle" aria-label="夜间模式" aria-pressed="false"><span aria-hidden="true"></span></button><nav class="goo-nav" aria-label="主导航"><span class="goo-indicator" aria-hidden="true"></span><a href="#work">作品</a><a href="#about">关于</a><a href="#contact">联系</a></nav></div></header></div>
+<main>
+<section class="showcase wrap" aria-labelledby="title" aria-roledescription="轮播">
+<div class="showcase-head"><p class="kicker">朱宁·资深视觉设计师</p><h1 id="title" tabindex="-1">BRAND VISUAL PORTFOLIO</h1><p class="showcase-years">2019–2026</p></div>
+<div class="showcase-stage" id="featured-stage" tabindex="0" aria-label="作品卡片，可拖拽、滚动或使用左右方向键切换">
+<div class="showcase-overlaps" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+<div class="showcase-controls">
+<div class="showcase-caption" aria-live="polite"><p id="featured-category"></p><strong id="featured-title"></strong><button type="button" id="featured-open" class="case-cta">查看案例 <span aria-hidden="true">→</span></button></div>
+<button type="button" id="featured-play" class="showcase-progress" aria-label="暂停轮播">
+  <progress id="featured-position" aria-label="作品轮播进度" value="1" max="9"></progress>
+</button>
+</div>
+</section>
+<section class="work wrap" id="work"><div class="heading"><div><p class="kicker">SELECTED WORK</p><h2>精选作品</h2></div><div class="filters" role="group" aria-label="筛选项目"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="brand" aria-pressed="false">品牌创意</button><button data-filter="aigc" aria-pressed="false">AIGC 视觉</button><button data-filter="business" aria-pressed="false">B 端视觉</button></div></div><div class="grid" id="projects"></div></section>
+<section class="about wrap" id="about" aria-labelledby="about-title">
+  <div class="about-panel">
+    <div class="about-collage">
+      <img src="about-seated.jpg" alt="浅色背景的黑西装坐姿人像" loading="lazy">
+      <img src="about-portrait-4.jpg" alt="花饰人像横幅" loading="lazy">
+      <img src="about-portrait-2.jpg" alt="浅色背景的黑衣人像" loading="lazy">
+    </div>
+    <div class="about-copy">
+      <h2 id="about-title">ABOUT ME</h2>
+      <dl class="about-stats">
+        <div><dt>7年+</dt><dd>工作经验</dd></div>
+        <div><dt>40+</dt><dd>项目经验</dd></div>
+        <div><dt>16+</dt><dd>服务品牌</dd></div>
+      </dl>
+      <div class="about-experience">
+        <p>7年+综合视觉设计经验<span class="about-punctuation">，</span>覆盖品牌<span class="about-punctuation">、</span>营销活动<span class="about-punctuation">、</span>产品UI及线下场景<span class="about-punctuation">。</span>曾独立负责多个从0到1的设计项目<span class="about-punctuation">，</span>具备需求分析<span class="about-punctuation">、</span>视觉方案制定与项目落地能力<span class="about-punctuation">，</span>并拥有平台视觉规范及营销素材系统建设经验<span class="about-punctuation">。</span>能够结合业务需求开展设计<span class="about-punctuation">，</span>利用AIGC辅助创意探索与素材制作<span class="about-punctuation">，</span>提高设计效率<span class="about-punctuation">。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap" id="contact" aria-labelledby="contact-title">
+  <p class="kicker">CONTACT</p><h2 id="contact-title">联系我</h2>
+  <div class="contact-grid">
+    <div class="contact-card"><h3>手机号</h3><a href="tel:+8618268032501">18268032501</a></div>
+    <div class="contact-card"><h3>邮箱</h3><a href="mailto:heihazhu@163.com">heihazhu@163.com</a></div>
+    <div class="contact-card contact-wechat">
+      <div><h3>微信</h3><p>ILOVEKEIKI</p></div>
+      <a class="contact-qr" href="wechat-qr.jpg" target="_blank" rel="noopener" aria-label="放大微信二维码"><img src="wechat-qr.jpg" width="696" height="696" alt="微信二维码" loading="lazy"></a>
+    </div>
+  </div>
+  <div class="footerline"><span>© 2026 朱宁 · ZHU NING</span><a href="#top">回到顶部</a></div></footer>
+<dialog id="case">
+  <div class="case-layout">
+    <header class="case-header"><button id="case-home" type="button" aria-label="返回首页">←</button><p class="kicker" id="case-category"></p><h2 id="case-title"></h2></header>
+    <nav id="case-index" aria-label="其他作品"></nav>
+    <div id="case-images" tabindex="0" role="region" aria-label="案例作品长图"></div>
+    <footer class="case-footer">
+      <button id="case-prev" type="button">上一案例</button>
+      <button id="close" type="button">返回作品集</button>
+      <button id="case-next" type="button">下一案例</button>
+    </footer>
+  </div>
+</dialog>
+</body>
+</html>
