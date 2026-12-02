@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // Preserve the desktop composition on phones while keeping pinch zoom available.
+  if (window.screen.width <= 680 && matchMedia('(pointer: coarse)').matches) {
+    document.querySelector('meta[name="viewport"]').content = 'width=1280';
+  }
+</script>
 <meta name="description" content="朱宁的品牌营销设计作品集，涵盖品牌创意、AIGC 营销视觉与 B 端视觉。">
 <title>朱宁 · 资深视觉设计师作品集</title>
-<link rel="icon" href="zn-logo.png" type="image/png">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
@@ -30,9 +35,9 @@
 <section class="about wrap" id="about" aria-labelledby="about-title">
   <div class="about-panel">
     <div class="about-collage">
-      <img src="about-seated.jpg" alt="浅色背景的黑西装坐姿人像" loading="lazy">
-      <img src="about-portrait-4.jpg" alt="花饰人像横幅" loading="lazy">
-      <img src="about-portrait-2.jpg" alt="浅色背景的黑衣人像" loading="lazy">
+      <img src="assets/about-seated.jpg" alt="浅色背景的黑西装坐姿人像" loading="lazy">
+      <img src="assets/about-portrait-4.jpg" alt="花饰人像横幅" loading="lazy">
+      <img src="assets/about-portrait-2.jpg" alt="浅色背景的黑衣人像" loading="lazy">
     </div>
     <div class="about-copy">
       <h2 id="about-title">ABOUT ME</h2>
@@ -55,7 +60,7 @@
     <div class="contact-card"><h3>邮箱</h3><a href="mailto:heihazhu@163.com">heihazhu@163.com</a></div>
     <div class="contact-card contact-wechat">
       <div><h3>微信</h3><p>ILOVEKEIKI</p></div>
-      <a class="contact-qr" href="wechat-qr.jpg" target="_blank" rel="noopener" aria-label="放大微信二维码"><img src="wechat-qr.jpg" width="696" height="696" alt="微信二维码" loading="lazy"></a>
+      <a class="contact-qr" href="assets/wechat-qr.jpg" target="_blank" rel="noopener" aria-label="放大微信二维码"><img src="assets/wechat-qr.jpg" width="696" height="696" alt="微信二维码" loading="lazy"></a>
     </div>
   </div>
   <div class="footerline"><span>© 2026 朱宁 · ZHU NING</span><a href="#top">回到顶部</a></div></footer>

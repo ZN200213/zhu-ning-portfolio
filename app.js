@@ -23,7 +23,7 @@ const projectDescriptions = {
 };
 
 function coverPath(code, shape) {
-  return `cover-${code}-${shape}.webp`;
+  return `assets/cover-${code}-${shape}.webp`;
 }
 
 const grid = document.querySelector('#projects');
@@ -77,7 +77,7 @@ function openCase(code) {
     image.alt = `${title} · 案例图`;
     image.width = width;
     image.height = height;
-    image.src = `case-${page}.webp`;
+    image.src = `assets/case-${page}.webp`;
     caseImages.append(image);
   }
   let currentThumbnail;
